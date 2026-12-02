@@ -1,0 +1,11 @@
+{
+  "name": "sub-lock-registry",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Free static registry of consumer hardware whose features depend on paid plans, quoted from maker pages (Diamond Ray Inc). Build output in dist/.",
+  "scripts": {
+    "build": "cd src && python3 ogimg.py && python3 build.py",
+    "dev": "wrangler pages dev dist --port 8820",
+    "test": "node tests/logic_check.js && python3 tests/check.py && python3 tests/e2e_check.py"
+  }
+}
